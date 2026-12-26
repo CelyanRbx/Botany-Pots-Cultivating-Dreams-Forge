@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:profanum_block"
+  },
+  "display": {
+    "block": "terramity:profanum_block"
+  },
+  "categories": [
+    "profanum"
+  ],
+  "growthModifier": 1
+}
