@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:reverium_block"
+  },
+  "display": {
+    "block": "terramity:reverium_block"
+  },
+  "categories": [
+    "reverium"
+  ],
+  "growthModifier": 1
+}

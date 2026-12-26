@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:exodium_block"
+  },
+  "display": {
+    "block": "terramity:exodium_block"
+  },
+  "categories": [
+    "exodium"
+  ],
+  "growthModifier": 1
+}

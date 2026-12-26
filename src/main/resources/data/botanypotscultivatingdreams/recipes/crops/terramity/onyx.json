@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:onyx"
+  },
+  "categories": [
+    "onyx"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:onyx_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:onyx"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

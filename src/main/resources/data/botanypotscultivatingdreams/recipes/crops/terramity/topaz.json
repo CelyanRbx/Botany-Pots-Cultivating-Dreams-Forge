@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:topaz"
+  },
+  "categories": [
+    "topaz"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:topaz_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:topaz"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

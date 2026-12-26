@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:daemonium_block"
+  },
+  "display": {
+    "block": "terramity:daemonium_block"
+  },
+  "categories": [
+    "daemonium"
+  ],
+  "growthModifier": 1
+}

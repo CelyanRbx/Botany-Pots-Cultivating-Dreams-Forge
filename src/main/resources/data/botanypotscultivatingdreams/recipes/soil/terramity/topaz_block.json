@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:topaz_block"
+  },
+  "display": {
+    "block": "terramity:topaz_block"
+  },
+  "categories": [
+    "topaz"
+  ],
+  "growthModifier": 1
+}

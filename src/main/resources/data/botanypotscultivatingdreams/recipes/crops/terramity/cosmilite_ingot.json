@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:cosmilite_ingot"
+  },
+  "categories": [
+    "cosmilite"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:cosmilite_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:cosmilite_ingot"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:nyxium_block"
+  },
+  "display": {
+    "block": "terramity:nyxium_block"
+  },
+  "categories": [
+    "nyxium"
+  ],
+  "growthModifier": 1
+}

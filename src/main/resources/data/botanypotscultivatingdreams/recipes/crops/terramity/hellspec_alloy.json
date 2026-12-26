@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:hellspec_alloy"
+  },
+  "categories": [
+    "hellspec_alloy"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:hellspec_alloy_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:hellspec_alloy"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

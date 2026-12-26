@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:iridescent_shard"
+  },
+  "categories": [
+    "iridescent_shard"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:iridescent_shard_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:iridescent_shard"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

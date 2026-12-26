@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:iridescent_shard_block"
+  },
+  "display": {
+    "block": "terramity:iridescent_shard_block"
+  },
+  "categories": [
+    "iridescent_shard"
+  ],
+  "growthModifier": 1
+}

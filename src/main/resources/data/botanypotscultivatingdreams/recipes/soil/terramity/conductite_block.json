@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:conductite_block"
+  },
+  "display": {
+    "block": "terramity:conductite_block"
+  },
+  "categories": [
+    "conductite"
+  ],
+  "growthModifier": 1
+}

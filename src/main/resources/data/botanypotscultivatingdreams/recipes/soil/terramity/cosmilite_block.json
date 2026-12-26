@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:cosmilite_block"
+  },
+  "display": {
+    "block": "terramity:cosmilite_block"
+  },
+  "categories": [
+    "cosmilite"
+  ],
+  "growthModifier": 1
+}

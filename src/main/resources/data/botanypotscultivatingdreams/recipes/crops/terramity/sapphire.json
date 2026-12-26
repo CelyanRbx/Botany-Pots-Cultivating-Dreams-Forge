@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:sapphire"
+  },
+  "categories": [
+    "sapphire"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:sapphire_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:sapphire"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

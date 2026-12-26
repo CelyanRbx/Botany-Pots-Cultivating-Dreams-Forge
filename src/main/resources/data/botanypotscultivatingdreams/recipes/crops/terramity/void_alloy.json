@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:void_alloy"
+  },
+  "categories": [
+    "void_alloy"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:void_alloy_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:void_alloy"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

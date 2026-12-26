@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:iridium_block"
+  },
+  "display": {
+    "block": "terramity:iridium_block"
+  },
+  "categories": [
+    "iridium"
+  ],
+  "growthModifier": 1
+}

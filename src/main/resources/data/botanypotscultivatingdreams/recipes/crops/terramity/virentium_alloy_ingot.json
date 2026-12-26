@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:virentium_alloy_ingot"
+  },
+  "categories": [
+    "virentium_alloy"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:virentium_alloy_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:virentium_alloy_ingot"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

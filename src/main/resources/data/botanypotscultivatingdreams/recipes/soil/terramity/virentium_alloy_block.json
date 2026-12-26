@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:virentium_alloy_block"
+  },
+  "display": {
+    "block": "terramity:virentium_alloy_block"
+  },
+  "categories": [
+    "virentium_alloy"
+  ],
+  "growthModifier": 1
+}

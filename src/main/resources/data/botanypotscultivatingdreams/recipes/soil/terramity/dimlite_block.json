@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:dimlite_block"
+  },
+  "display": {
+    "block": "terramity:dimlite_block"
+  },
+  "categories": [
+    "dimlite"
+  ],
+  "growthModifier": 1
+}

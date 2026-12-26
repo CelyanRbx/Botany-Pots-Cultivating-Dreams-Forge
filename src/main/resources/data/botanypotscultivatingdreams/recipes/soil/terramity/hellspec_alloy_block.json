@@ -1,0 +1,13 @@
+{
+  "type": "botanypots:soil",
+  "input": {
+    "item": "terramity:hellspec_alloy_block"
+  },
+  "display": {
+    "block": "terramity:hellspec_alloy_block"
+  },
+  "categories": [
+    "hellspec_alloy"
+  ],
+  "growthModifier": 1
+}

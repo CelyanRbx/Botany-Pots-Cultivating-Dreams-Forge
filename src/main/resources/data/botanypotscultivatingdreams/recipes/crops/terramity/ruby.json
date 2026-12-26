@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:ruby"
+  },
+  "categories": [
+    "ruby"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:ruby_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:ruby"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}

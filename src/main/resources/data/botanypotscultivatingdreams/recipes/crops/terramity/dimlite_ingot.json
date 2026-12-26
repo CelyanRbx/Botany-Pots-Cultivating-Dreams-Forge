@@ -1,0 +1,23 @@
+{
+  "type": "botanypots:crop",
+  "seed": {
+    "item": "terramity:dimlite_ingot"
+  },
+  "categories": [
+    "dimlite"
+  ],
+  "growthTicks": 1200,
+  "display": {
+    "block": "terramity:dimlite_block"
+  },
+  "drops": [
+    {
+      "chance": 1.00,
+      "output": {
+        "item": "terramity:dimlite_ingot"
+      },
+      "minRolls": 2,
+      "maxRolls": 3
+    }
+  ]
+}
